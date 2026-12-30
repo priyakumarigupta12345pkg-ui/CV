@@ -357,16 +357,25 @@ a {
 }
 
 .hero-visual-card {
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
   border: 2px solid #000000;
   border-bottom: none;
   border-radius: 230px 230px 0 0;
-  padding: 36px 24px 28px;
+  padding: 28px 16px 0;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+}
+
+.hero-cutout-img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .hero-monogram-badge {
